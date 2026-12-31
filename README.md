@@ -1,2 +1,4 @@
 # cybersecurity-homelab
-Cybersecurity - Homelab
+Goals
+Tools Used
+What I Learned
