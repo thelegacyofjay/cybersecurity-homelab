@@ -1,4 +1,4 @@
-# 🛡️ Cybersecurity Home Lab & Security+ Projects
+# Cybersecurity Home Lab & Security+ Projects
 
 Welcome to my cybersecurity learning and project repository! I am currently pivoting from B2B sales and strategic communications back into tech, building hands-on experience while studying for the **CompTIA Security+ (SY0-701)** certification. 
 
@@ -6,7 +6,7 @@ This repository documents my home labs, security configurations, network analysi
 
 ---
 
-## 🚀 Projects Index
+## Projects Index
 
 | Project Name | Objective | Tools Used | Status |
 | :--- | :--- | :--- | :--- |
@@ -17,7 +17,7 @@ This repository documents my home labs, security configurations, network analysi
 
 ---
 
-## 🛠️ Current Tech Stack & Labs Tooling
+## Current Tech Stack & Labs Tooling
 - **Hypervisors:** VirtualBox / VMware Workstation
 - **Operating Systems:** Kali Linux, Ubuntu Server, Windows Server, Windows 10/11
 - **Analysis & Monitoring:** Wireshark, Splunk/Wazuh
@@ -25,6 +25,6 @@ This repository documents my home labs, security configurations, network analysi
 
 ---
 
-## 📬 Connect With Me
+## Connect With Me
 - **LinkedIn:** https://www.linkedin.com/in/jamariowells/
 - **Certification Focus:** CompTIA Security+ (Target: Q1 2027)
