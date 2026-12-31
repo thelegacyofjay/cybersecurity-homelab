@@ -26,5 +26,5 @@ This repository documents my home labs, security configurations, network analysi
 ---
 
 ## 📬 Connect With Me
-- **LinkedIn:** [https://www.linkedin.com/in/jamariowells/]
+- **LinkedIn:** https://www.linkedin.com/in/jamariowells/
 - **Certification Focus:** CompTIA Security+ (Target: Q1 2027)
