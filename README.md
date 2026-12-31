@@ -10,10 +10,10 @@ This repository documents my home labs, security configurations, network analysi
 
 | Project Name | Objective | Tools Used | Status |
 | :--- | :--- | :--- | :--- |
-| **01 - Network Traffic & Wireshark Analysis** | Analyze PCAP files to identify malicious traffic and threats | Wireshark, tshark | ⏳ Upcoming |
-| **02 - SIEM & Log Monitoring Lab** | Deploy a centralized logging system to monitor endpoint attacks | Wazuh / Splunk, Linux, Windows | ⏳ Upcoming |
-| **03 - Active Directory Hardening** | Set up Windows Server, implement least privilege, and audit policies | VirtualBox, Windows Server, AD | ⏳ Upcoming |
-| **04 - Vulnerability Assessment & Remediation** | Scan internal test machines and remediate critical flaws | Nessus, Nmap | ⏳ Upcoming |
+| **01 - Network Traffic & Wireshark Analysis** | Analyze PCAP files to identify malicious traffic and threats | Wireshark, tshark | Upcoming |
+| **02 - SIEM & Log Monitoring Lab** | Deploy a centralized logging system to monitor endpoint attacks | Wazuh / Splunk, Linux, Windows | Upcoming |
+| **03 - Active Directory Hardening** | Set up Windows Server, implement least privilege, and audit policies | VirtualBox, Windows Server, AD | Upcoming |
+| **04 - Vulnerability Assessment & Remediation** | Scan internal test machines and remediate critical flaws | Nessus, Nmap | Upcoming |
 
 ---
 
