@@ -1,6 +1,6 @@
 # Incident Response & Endpoint Triage Lab Report
 
-- **Analyst:** Jay Wells
+- **Analyst:** JaMario Wells
 - **Date:** January 1, 2027
 - **Environment:** Windows 11 Workstation (`JayWells`)
 - **Framework:** NIST / CompTIA Security+ (SY0-701) PICERL Incident Response Lifecycle
@@ -11,7 +11,7 @@ On January 1, 2027, a targeted social engineering (spear-phishing) attempt imper
 **Final Status:** Contained & Clean (Zero confirmed persistence or compromise on the endpoint).
 
 ## 2. Attack Vector & Indicators of Compromise (IoCs)
-- **Delivery Vector:** Phishing email impersonating a recruiter (`hr@niprornalsolution.com` in the captured email header; note the typo relative to "Nipro Renal Solutions USA, Corp.") regarding a fake Regional Sales Manager interview invitation.
+- **Delivery Vector:** Phishing email impersonating a recruiter (`hr@niprorenalsolution.com` in the captured email header; note the typo relative to "Nipro Renal Solutions USA, Corp.") regarding a fake Regional Sales Manager interview invitation.
 - **Lure Mechanism:** Scheduling/booking workflow tied to a Windows-only requirement that led to an RMM agent installer.
 - **Payload Type:** Unattended Remote Access / RMM Agent (Zoho Assist Unattended Agent setup wizard).
 - **Attack Techniques (MITRE ATT&CK):**
