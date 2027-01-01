@@ -14,6 +14,9 @@ This repository documents my home labs, security configurations, network analysi
 | **02 - SIEM & Log Monitoring Lab** | Deploy a centralized logging system to monitor endpoint attacks | Wazuh / Splunk, Linux, Windows | Upcoming |
 | **03 - Active Directory Hardening** | Set up Windows Server, implement least privilege, and audit policies | VirtualBox, Windows Server, AD | Upcoming |
 | **04 - Vulnerability Assessment & Remediation** | Scan internal test machines and remediate critical flaws | Nessus, Nmap | Upcoming |
+| 05 Healthcare Telemetry & HIPAA Triage | Clinic telemetry simulation, EHR & medical-IoT monitoring, clinical-impact alert escalation | HIPAA, Telemetry / Triage Workflows | Upcoming |
+| 06 AI Workflow & LLM Data Monitoring | Shadow AI detection, sensitive data exposure controls, prompt injection monitoring | OWASP LLM Top 10, MITRE ATLAS | Upcoming |
+| 07 Phishing & RMM Incident Response | Lookalike recruiter triage (`niprornalsolution.com`), Zoho Assist unattended agent, persistence & log checks | Windows Defender, PICERL, MITRE ATT&CK | [View Lab 07](./Labs/07-Phishing-RMM-Incident-Response) |
 
 ---
 
